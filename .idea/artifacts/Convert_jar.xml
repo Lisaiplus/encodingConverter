@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Convert:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Convert_jar</output-path>
+    <root id="archive" name="Convert.jar">
+      <element id="module-output" name="Convert" />
+    </root>
+  </artifact>
+</component>
